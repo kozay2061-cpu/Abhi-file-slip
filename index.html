@@ -638,115 +638,6 @@ textarea.fm{min-height:120px;resize:vertical;line-height:1.7}
 .past-question-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;padding-top:9px;border-top:1px solid var(--ln)}
 .past-progress-box .row2{margin-top:0}
 
-
-/* === UI Polish: AI cards, filter groups, chips & detail tags === */
-body{padding-bottom:84px !important}
-
-/* Fix #1: AI local search card header overflow / narrow column */
-.dict-item-card{overflow:hidden;word-break:break-word}
-.dict-item-head{
-  display:flex !important;
-  flex-direction:column !important;
-  align-items:flex-start !important;
-  gap:6px !important;
-  margin-bottom:8px !important;
-}
-.dict-item-word{
-  width:100% !important;
-  line-height:1.55 !important;
-  white-space:normal !important;
-  word-break:break-word !important;
-}
-.dict-item-tag{
-  white-space:normal !important;
-  max-width:100% !important;
-  line-height:1.45 !important;
-  font-size:0.75rem !important;
-  padding:3px 10px !important;
-  background:rgba(147,145,242,0.16) !important;
-  border:1px solid rgba(147,145,242,0.38) !important;
-  color:var(--ink) !important;
-}
-
-/* Fix #2 & #3: Past exam & Exam topic filter separation & brighter chips */
-.filter-group{
-  padding:8px 0 10px;
-  border-top:1px solid var(--ln);
-}
-.filter-group:first-of-type{
-  border-top:none;
-  padding-top:2px;
-}
-.filter-group-label{
-  display:block;
-  font-size:0.76rem;
-  font-weight:700;
-  color:var(--gold);
-  letter-spacing:0.01em;
-  margin:0 0 6px;
-}
-.chips{gap:8px !important}
-.chip{
-  border:1px solid rgba(147,145,242,0.36) !important;
-  background:rgba(147,145,242,0.12) !important;
-  color:var(--ink) !important;
-  font-weight:600;
-  padding:5px 13px !important;
-}
-:root:not([data-theme="dark"]) .chip{
-  border:1px solid rgba(74,72,190,0.28) !important;
-  background:rgba(74,72,190,0.07) !important;
-}
-.chip i{
-  margin-left:5px;
-  font-style:normal;
-  font-size:0.78em;
-  opacity:0.85;
-  padding:1px 6px;
-  border-radius:999px;
-  background:rgba(255,255,255,0.10);
-}
-.chip.on{
-  border-color:var(--gold) !important;
-  background:var(--gold) !important;
-  color:var(--gt) !important;
-}
-.chip.on i{
-  background:rgba(0,0,0,0.14);
-  opacity:1;
-}
-.past-search-row{
-  display:flex;
-  flex-wrap:wrap;
-  gap:8px;
-  margin-top:10px;
-}
-.past-search-row select,
-.past-search-row input{
-  flex:1 1 150px;
-  min-width:0;
-}
-
-/* Fix #4: Citta detail summary chips (ကာမ / အကုသိုလ် / ဇောစိတ်) & lower cards */
-.citta-meta-chips{
-  margin-top:10px !important;
-  margin-bottom:12px !important;
-}
-.citta-meta-chips .chip{
-  border-color:var(--ac) !important;
-  background:rgba(147,145,242,0.20) !important;
-  color:var(--ink) !important;
-  font-weight:700 !important;
-  box-shadow:0 1px 4px rgba(0,0,0,0.18);
-}
-.box h3{
-  display:flex;
-  align-items:center;
-  flex-wrap:wrap;
-  gap:6px;
-  line-height:1.5 !important;
-}
-
 </style>
 </head>
 <body>
@@ -33528,15 +33419,15 @@ function pastHome() {
   let h = `<div class="box subject-selector-box">` +
     `<h3>${titleText}</h3>` +
     `<div class="sub" style="margin-bottom:10px">${subText}</div>` +
-    `<div class="filter-group"><span class="filter-group-label">အဆင့် ရွေးချယ်ရန်</span><div class="chips">${levels.map(([id, lbl, cnt]) => `<button class="chip ${PAST_STATE.level === id ? "on" : ""}" data-plevel="${id}">${lbl}<i>${bm(cnt)}</i></button>`).join("")}</div></div>` +
-    `<div class="filter-group"><span class="filter-group-label">ဘာသာရပ် / အပိုင်း</span><div class="chips">${secs.map(([id, lbl, cnt]) => `<button class="chip ${PAST_STATE.sec === id ? "on" : ""}" data-psec="${id}">${lbl}<i>${bm(cnt)}</i></button>`).join("")}</div></div>` +
-    `<div class="filter-group"><span class="filter-group-label">ခုနှစ်အပိုင်းအခြား</span><div class="chips">${eras.map(([id, lbl]) => `<button class="chip ${PAST_STATE.era === id ? "on" : ""}" data-pera="${id}">${lbl}</button>`).join("")}` +
-    `<button class="chip ${PAST_STATE.hideAns ? "on" : ""}" data-phide="1">${PAST_STATE.hideAns ? "အဖြေအားလုံး ပြမည်" : "အဖြေဝှက်၍ ကျက်မည်"}</button></div></div>` +
-    `<div class="filter-group"><span class="filter-group-label">အရင်းအမြစ်</span><div class="chips">` +
+    `<div class="chips" style="margin-bottom:8px">${levels.map(([id, lbl, cnt]) => `<button class="chip ${PAST_STATE.level === id ? "on" : ""}" data-plevel="${id}">${lbl}<i>${bm(cnt)}</i></button>`).join("")}</div>` +
+    `<div class="chips">${secs.map(([id, lbl, cnt]) => `<button class="chip ${PAST_STATE.sec === id ? "on" : ""}" data-psec="${id}">${lbl}<i>${bm(cnt)}</i></button>`).join("")}</div>` +
+    `<div class="chips" style="margin-top:8px">${eras.map(([id, lbl]) => `<button class="chip ${PAST_STATE.era === id ? "on" : ""}" data-pera="${id}">${lbl}</button>`).join("")}` +
+    `<button class="chip ${PAST_STATE.hideAns ? "on" : ""}" data-phide="1">${PAST_STATE.hideAns ? "အဖြေအားလုံး ပြမည်" : "အဖြေဝှက်၍ ကျက်မည်"}</button></div>` +
+    `<div class="chips" style="margin-top:8px">` +
     `<button class="chip ${PAST_STATE.source === "all" ? "on" : ""}" data-psource="all">အရင်းအမြစ်အားလုံး<i>${bm(levelPool.length)}</i></button>` +
     `<button class="chip ${PAST_STATE.source === "official" ? "on" : ""}" data-psource="official">အစိုးရစာမေးပွဲ<i>${bm(levelPool.filter(x => (x.source || "official") === "official").length)}</i></button>` +
     `<button class="chip ${PAST_STATE.source === "practice" ? "on" : ""}" data-psource="practice">စံပြ/အခြားမေးခွန်း<i>${bm(levelPool.filter(x => x.source === "practice").length)}</i></button>` +
-    `</div></div>` +
+    `</div>` +
     `<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">` +
     `<select id="pastYearSelect" style="padding:9px 10px;border-radius:10px;border:1px solid var(--ln, #ccc);background:var(--bg, #fff);color:inherit;font-size:0.93rem;min-width:155px">` +
     `<option value="all" ${PAST_STATE.year === "all" ? "selected" : ""}>နှစ်အလိုက် ရွေးရန် (အားလုံး)</option>` +
@@ -33554,7 +33445,7 @@ function pastHome() {
 
 function examHome() {
   const topicCount = t => EXAM_BANK.filter(q => q.t == t).length;
-  let h = `<div class="box subject-selector-box"><h3>မေးခွန်းများကို ဘာသာရပ်အလိုက် လေ့ကျင့်ရန်</h3><div class="note" style="margin:-2px 0 10px">နှစ်အလိုက်မဟုတ်ဘဲ စိတ်၊ စေတသိက်၊ ရုပ်၊ ဝီထိ စသည့် ခေါင်းစဉ်အလိုက် စုထားပါသည်။</div><div class="filter-group"><span class="filter-group-label">ခေါင်းစဉ် ရွေးချယ်ရန်</span><div class="chips">${EXAM_TOPICS.map(t => `<button class="chip ${EXAM.topic == t ? "on" : ""}" data-et="${t}">${t}<i>${bm(topicCount(t))}</i></button>`).join("")}</div></div></div>`;
+  let h = `<div class="box subject-selector-box"><h3>မေးခွန်းများကို ဘာသာရပ်အလိုက် လေ့ကျင့်ရန်</h3><div class="chips">${EXAM_TOPICS.map(t => `<button class="chip ${EXAM.topic == t ? "on" : ""}" data-et="${t}">${t}<i>${bm(topicCount(t))}</i></button>`).join("")}</div><div class="note">နှစ်အလိုက်မဟုတ်ဘဲ စိတ်၊ စေတသိက်၊ ရုပ်၊ ဝီထိ စသည့် ခေါင်းစဉ်အလိုက် စုထားပါသည်။</div></div>`;
   const wrongCount = EXAM_WRONG.filter(q => q.t == EXAM.topic).length;
   h += `<div class="box subject-selector-box"><div class="nm" style="font-size:1.05rem">${EXAM.topic} မေးခွန်း</div><div class="sub">လေ့ကျင့်ရန် ${topicCount(EXAM.topic)} ပုဒ် · မှားထားသောမေးခွန်း ${wrongCount} ပုဒ်</div><div class="chips" style="margin-top:12px"><button class="chip on" data-estart="1">မေးခွန်း စတင်ဖြေမည်</button><button class="chip" data-ereview="1" ${wrongCount ? "" : "disabled"}>မှားထားတာ ပြန်ဖြေမည်</button></div></div>`;
   if (EXAM.pool.length && EXAM.pos < EXAM.pool.length) {
@@ -34423,7 +34314,7 @@ function render() {
     const c = T[s.i];
     const row = (l, t) => `<div class="box"><h3>${t || l}</h3><div class="chips">${attr(c, l).map(v => chip(l, v)).join("")}</div></div>`;
     h = `<button class="back" data-b>‹ နောက်သို့</button><div class="nm">${c.n}</div><div class="sub">${c.s}</div>` +
-      `<div class="chips citta-meta-chips">${chip("ဘူမိ", c.pl)}${chip("ဇာတိ", c.j)}${chip("ဇော", c.jv ? "ဇောစိတ်" : "ဇောမဟုတ်")}</div>` +
+      `<div class="chips" style="margin-top:8px">${chip("ဘူမိ", c.pl)}${chip("ဇာတိ", c.j)}${chip("ဇော", c.jv ? "ဇောစိတ်" : "ဇောမဟုတ်")}</div>` +
       jhBox(c) + row("ဝေဒနာ") + row("ဟေတု", "ဟေတု " + c.hetu.length + " ပါး") + row("ဒွါရ") + row("ဝတ္ထု") + vNote(c) + row("ကိစ္စ") +
       `<div class="box"><h3>အာရုံ</h3><div class="chips">${c.ar.map(v => chip("အာရုံ", v)).join("")}</div><div class="note">${c.an}</div></div>` +
       `<div class="box"><h3>ယှဉ်သော စေတသိက် ${toMmNum(cnt(c))} ပါး</h3>` +
