@@ -30,7 +30,7 @@ html{
 body{
   margin:0 auto;
   max-width:600px;
-  padding:12px 14px 84px;
+  padding:12px 14px 48px;
   background:var(--bg);
   color:var(--ink);
   font-family:"Noto Sans Myanmar","Padauk","Myanmar Text",sans-serif;
@@ -232,46 +232,31 @@ summary::before{
 }
 details[open]>summary::before{transform:rotate(90deg)}
 
-.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
 .chip{
-  border:1px solid rgba(147,145,242,0.38);
-  background:rgba(147,145,242,0.13);
+  border:1px solid var(--ln);
+  background:var(--tint);
   border-radius:999px;
-  padding:5px 13px;
+  padding:4px 14px;
   font-size:0.875rem;
-  font-weight:600;
-  line-height:1.75;
+  line-height:1.8;
   color:var(--ink);
-}
-:root[data-theme="light"] .chip:not(.on){
-  border-color:rgba(74,72,190,0.28);
-  background:rgba(74,72,190,0.07);
-}
-@media (prefers-color-scheme:light){
-  :root:not([data-theme="dark"]) .chip:not(.on){
-    border-color:rgba(74,72,190,0.28);
-    background:rgba(74,72,190,0.07);
-  }
 }
 .chip:hover{border-color:var(--ac)}
 .chip.on{
-  background:var(--gold) !important;
-  border-color:var(--gold) !important;
-  color:var(--gt) !important;
+  background:var(--gold);
+  border-color:var(--gold);
+  color:var(--gt);
   font-weight:700;
+}
+.chip.on i{
+  color:var(--gt);
 }
 .chip i{
   font-style:normal;
   color:var(--mu);
-  font-size:0.78rem;
+  font-size:0.85rem;
   margin-left:5px;
-  padding:1px 6px;
-  border-radius:999px;
-  background:rgba(255,255,255,0.10);
-}
-.chip.on i{
-  color:var(--gt);
-  background:rgba(0,0,0,0.14);
 }
 .back{
   border:0;
@@ -296,14 +281,11 @@ details[open]>summary::before{transform:rotate(90deg)}
 }
 .box h3{
   margin:0 0 8px;
-  font-size:0.9rem;
-  line-height:1.55;
+  font-size:0.875rem;
   color:var(--gold);
   font-weight:700;
   display:flex;
   align-items:center;
-  flex-wrap:wrap;
-  gap:6px;
 }
 .box h3::before{
   content:"";
@@ -503,48 +485,35 @@ textarea.fm{min-height:120px;resize:vertical;line-height:1.7}
   display: flex;
   flex-direction: column;
   gap: 8px;
-  max-height: 60vh;
+  max-height: 55vh;
   overflow-y: auto;
-  -webkit-overflow-scrolling: touch;
-  padding-right: 2px;
   margin-top: 6px;
 }
 .dict-item-card {
-  flex: 0 0 auto;
-  min-height: fit-content;
-  padding: 12px 13px;
+  padding: 10px 12px;
   border-radius: 10px;
   background: var(--bg);
   border: 1px solid var(--ln);
-  overflow-wrap: break-word;
-  word-break: break-word;
 }
 .dict-item-head {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 6px;
-  margin-bottom: 8px;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 4px;
 }
 .dict-item-word {
-  width: 100%;
   font-weight: 700;
   color: var(--ac);
   font-size: 0.96rem;
-  line-height: 1.55;
-  white-space: normal;
-  word-break: break-word;
 }
 .dict-item-tag {
-  font-size: 0.75rem;
-  line-height: 1.45;
-  padding: 3px 10px;
+  font-size: 0.72rem;
+  padding: 2px 7px;
   border-radius: 999px;
-  background: rgba(147, 145, 242, 0.16);
-  border: 1px solid rgba(147, 145, 242, 0.38);
-  color: var(--ink);
-  white-space: normal;
-  max-width: 100%;
+  background: var(--tint);
+  color: var(--mu);
+  white-space: nowrap;
 }
 .dict-item-meaning {
   font-size: 0.88rem;
@@ -658,41 +627,3 @@ textarea.fm{min-height:120px;resize:vertical;line-height:1.7}
 .past-no-answer{margin-top:8px;padding:9px 11px;border:1px dashed var(--gold);border-radius:10px;background:var(--tint);color:var(--mu);font-size:.86rem;line-height:1.7}
 .past-question-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;padding-top:9px;border-top:1px solid var(--ln)}
 .past-progress-box .row2{margin-top:0}
-
-/* === UI Polish: Filter groups & Citta detail summary chips === */
-.filter-group{
-  padding:8px 0 10px;
-  border-top:1px solid var(--ln);
-}
-.filter-group:first-of-type{
-  border-top:none;
-  padding-top:2px;
-}
-.filter-group-label{
-  display:block;
-  font-size:0.76rem;
-  font-weight:700;
-  color:var(--gold);
-  margin:0 0 6px;
-}
-.past-search-row{
-  display:flex;
-  flex-wrap:wrap;
-  gap:8px;
-  margin-top:10px;
-}
-.past-search-row select,
-.past-search-row input{
-  flex:1 1 150px;
-  min-width:0;
-}
-.citta-meta-chips{
-  margin:10px 0 12px;
-}
-.citta-meta-chips .chip{
-  border-color:var(--ac);
-  background:rgba(147,145,242,0.20);
-  color:var(--ink);
-  font-weight:700;
-  box-shadow:0 1px 4px rgba(0,0,0,0.18);
-}
