@@ -975,7 +975,7 @@ async function handleAiAsk(button) {
       ""
     );
     saveAiHistory(question, { ...result, reply: cleanedReply });
-    output.innerText = "🤖 AI ရှင်းလင်းချက်\n" + cleanedReply;
+    output.innerText = "🤖 AI ရှင်းလင်းချက်\n" + cleanedReply.replace(/\*\*/g, "").replace(/^#{1,6}\s*/gm, "");
     renderAiSources(result.sources, result.searchQueries);
   } catch (error) {
     if (localHits.length) {
