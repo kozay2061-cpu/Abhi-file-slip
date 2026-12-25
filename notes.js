@@ -33,7 +33,6 @@
     var box=area.closest('.box')||area.parentNode;
     var old=document.getElementById('okNotes'); if(old) old.remove();
     var wrap=el('div'); wrap.id='okNotes';
-    wrap.appendChild(el('div','ဤမှတ်စုကို ဆရာထံ ပို့ပါမည်။ အတည်ပြုလျှင် အားလုံး မြင်ရပါမည်။','font-size:.8rem;color:var(--mu);margin:6px 0'));
     var list=Object.values(approved[GCUR]||{});
     if(list.length){
       var card=el('div'); card.className='box'; card.appendChild(el('h3','ဆရာ အတည်ပြုပြီး မှတ်စုများ'));
