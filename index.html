@@ -639,14 +639,15 @@ textarea.fm{min-height:120px;resize:vertical;line-height:1.7}
 .past-progress-box .row2{margin-top:0}
 
 /* အကွက်များ၏ ဘောင်နှင့် အရိပ် ထင်ရှားစေရန် */
-.chip,.dict-chip{border:1px solid rgba(135,135,160,.38);box-shadow:none}
+.chip,.dict-chip{border:1.5px solid var(--ac);box-shadow:0 2px 6px rgba(0,0,0,.28)}
 .chip.on{border-color:var(--gold)}
-.box{border:1px solid rgba(135,135,160,.28);box-shadow:0 4px 14px rgba(0,0,0,.22)}
+.box{border:1.5px solid var(--ac);box-shadow:0 4px 14px rgba(0,0,0,.3)}
 /* AI မေးမြန်းရန် ရလဒ် ခေါင်းစဉ် အပြည့်ပြရန် */
 #aiLocalBox .dict-item-head{flex-direction:column;align-items:flex-start;gap:6px}
 #aiLocalBox .dict-item-word{width:100%}
 #aiLocalBox .dict-item-tag{white-space:normal}
 </style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
@@ -661,5 +662,6 @@ textarea.fm{min-height:120px;resize:vertical;line-height:1.7}
 <script src="app.js"></script>
 <script src="ui-extra.js"></script>
 <script src="progress.js"></script>
+<script src="color.js"></script>
 </body>
 </html>
