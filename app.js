@@ -1154,9 +1154,14 @@ function renderPdfListHtml() {
       ? `<button type="button" class="chip ${PDF_STATE.delConfirmId === it.id ? "on" : ""}" data-pdfdel="${escMedia(it.id)}" style="white-space:nowrap">${PDF_STATE.delConfirmId === it.id ? "✓ ဖျက်ရန်သေချာ" : "🗑️"}</button>`
       : "";
     const inlineReader = isAct ? renderPdfViewerBox(it, false) : "";
+    // မျက်နှာဖုံး: it.cover ရှိလျှင် သုံး၊ မရှိလျှင် Google Drive thumbnail
+    const driveId = (String(it.url).match(/drive\.google\.com\/file\/d\/([\w-]+)/) || [])[1];
+    const coverSrc = it.cover || (driveId ? `https://drive.google.com/thumbnail?id=${driveId}&sz=w300` : "");
+    const coverImg = coverSrc ? `<img src="${escMedia(coverSrc)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" style="width:90px;height:auto;align-self:flex-start;border-radius:6px;border:1px solid var(--ln)">` : "";
     return `<div class="box" style="border-color:${isAct ? "var(--ac)" : "var(--ln)"};border-width:${isAct ? "1.5px" : "1px"};margin-bottom:10px">` +
       `<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap">` +
-        `<div style="flex:1;min-width:200px">` +
+        coverImg +
+        `<div style="flex:1;min-width:160px">` +
           `<div style="font-size:0.82rem;opacity:0.78;margin-bottom:4px">📕 PDF စာအုပ် · ${escMedia(it.cat)}</div>` +
           `<div style="font-weight:700;font-size:1rem;margin-bottom:4px;line-height:1.6">${escMedia(it.title)}</div>` +
           (it.speaker ? `<div style="font-size:0.86rem;opacity:0.85;margin-bottom:4px">ရေးသား/ပို့ချသူ — ${escMedia(it.speaker)}</div>` : "") +
