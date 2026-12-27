@@ -1410,6 +1410,9 @@ function renderMediaListHtml() {
 }
 
 const MEDIA_COURSE_LABELS = {
+  "wayama-fb-l1": "အရှင်ဝါယာမသာရ အဘိဓမ္မာ ပထမဆင့် (Facebook)",
+  "wayama-fb-l2": "အရှင်ဝါယာမသာရ အဘိဓမ္မာ ဒုတိယဆင့် (Facebook)",
+  "wayama-fb-l3": "အရှင်ဝါယာမသာရ အဘိဓမ္မာ တတိယဆင့် (Facebook)",
   "vid-2018-l1": "အဘိဓမ္မာ (ရိုးရိုး) ပထမဆင့်သင်တန်း (၂၀၁၈)",
   "vid-2018-l1-gq": "အဘိဓမ္မာ (ရိုးရိုး) ပထမဆင့် (၂၀၁၈) (Good Quality)",
   "vid-2018-rev": "အဘိဓမ္မာ (ရိုးရိုး) အနီးကပ်သင်တန်း (၂၀၁၈)",
@@ -1514,12 +1517,12 @@ function mediaHome() {
     if (c > 0) secs.push([k, lbl, c]);
   });
   const mp3Count = coursePool.filter(x => x.type === "mp3").length;
-  const mp4Count = coursePool.filter(x => x.type === "mp4" || x.type === "youtube").length;
+  const mp4Count = coursePool.filter(x => x.type === "mp4" || x.type === "youtube" || x.type === "facebook").length;
 
   let h = `<div class="box subject-selector-box">` +
     `<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px">` +
       `<button type="button" class="chip" data-mspeaker="">← ဆရာ / ဆရာတော်များ စာရင်းသို့</button>` +
-      `<span style="font-size:0.86rem;opacity:0.8">🎬 ${bm(spPool.filter(x => x.type === "mp4" || x.type === "youtube").length)} · 🎧 ${bm(spPool.filter(x => x.type === "mp3").length)}</span>` +
+      `<span style="font-size:0.86rem;opacity:0.8">🎬 ${bm(spPool.filter(x => x.type === "mp4" || x.type === "youtube" || x.type === "facebook").length)} · 🎧 ${bm(spPool.filter(x => x.type === "mp3").length)}</span>` +
     `</div>` +
     `<h3>🎙️ ${escMedia(MEDIA_STATE.speaker)}</h3>` +
     (courses.length > 1 ? `<div class="chips" style="margin:10px 0 8px">${courses.map(([k, lbl, cnt]) => `<button class="chip ${MEDIA_STATE.course === k ? "on" : ""}" data-mcourse="${escMedia(k)}">${escMedia(lbl)}<i>${bm(cnt)}</i></button>`).join("")}</div>` : `<div style="height:8px"></div>`) +
@@ -2300,7 +2303,7 @@ const MAIN_MENU_ITEMS = [
   ["vithi", "ဝီထိ", "စိတ်ဖြစ်စဉ်များ"],
   ["rupa", "ရုပ် ၂၈", "ရုပ်တရားများ"],
   ["tbl", "ဇယား", "အဘိဓမ္မာ အနှစ်ချုပ်ဇယား"],
-  ["study", "ကျက်ရန်", "ကတ်ဖြင့် လေ့ကျင့်ခန်း"],
+  ["study", "ကျက်ရန်", "လေ့ကျင့်ခန်း"],
   ["exam", "မေးခွန်း", "စမ်းသပ်ဖြေဆိုရန်"],
   ["past", "မေးခွန်းဟောင်း", "စာမေးပွဲဟောင်းများ"],
   ["gl", "အဓိပ္ပါယ်", "ပါဠိဝေါဟာရများ"],
