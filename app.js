@@ -1156,7 +1156,7 @@ function renderPdfListHtml() {
     const inlineReader = isAct ? renderPdfViewerBox(it, false) : "";
     // မျက်နှာဖုံး: it.cover ရှိလျှင် သုံး၊ မရှိလျှင် Google Drive thumbnail
     const driveId = (String(it.url).match(/drive\.google\.com\/file\/d\/([\w-]+)/) || [])[1];
-    const coverSrc = it.cover || (driveId ? `https://drive.google.com/thumbnail?id=${driveId}&sz=w300` : "");
+    const coverSrc = it.cover || (driveId ? `https://drive.google.com/thumbnail?id=${driveId}&sz=w300` : `covers/${encodeURIComponent(it.id)}.jpg`);
     const coverImg = coverSrc ? `<img src="${escMedia(coverSrc)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" style="width:90px;height:auto;align-self:flex-start;border-radius:6px;border:1px solid var(--ln)">` : "";
     return `<div class="box" style="border-color:${isAct ? "var(--ac)" : "var(--ln)"};border-width:${isAct ? "1.5px" : "1px"};margin-bottom:10px">` +
       `<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap">` +
