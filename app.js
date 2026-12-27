@@ -1382,7 +1382,7 @@ function renderMediaListHtml() {
     const inlinePlayer = isAct ? (
       `<div style="margin-top:12px;padding-top:10px;border-top:1px solid var(--ln)">` +
         (isYt && ytId
-          ? `<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px;background:#000"><iframe src="https://www.youtube.com/embed/${escMedia(ytId)}?rel=0" title="${escMedia(it.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;border:0"></iframe></div>`
+          ? `<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px;background:#000"><iframe referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/${escMedia(ytId)}?rel=0" title="${escMedia(it.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;border:0"></iframe></div>`
           : isFb
           ? `<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px;background:#000"><iframe src="${escMedia(getFacebookVideoEmbedUrl(it.url))}" title="${escMedia(it.title)}" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;border:0"></iframe></div>`
           : isVideo
