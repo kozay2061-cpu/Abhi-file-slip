@@ -2382,5 +2382,16 @@ const PDF_LIST = [
     "title": "ဆဋ္ဌသံဂါယနာဖွင့်ပွဲအခန်းအနားကြီး",
     "speaker": "မဟာစည်ဆရာတော် ဦးသောဘဏ မဟာထေရ်",
     "url": "https://dhammadownload.com/File-Library/MahasiSayadawUSobhanaMahathera/MahasiSayadaw-SatHtaThangaYadanaropening.pdf"
-  }
+  },
+  {"id": "pdfwy1", "catId": "wayama", "cat": "အရှင်ဝါယာမသာရ စာအုပ်များ", "title": "အရှင်ဝါယာမသာရ စာအုပ် (၁)", "speaker": "ဆရာတော် ဦးဝါယမသာရ", "url": "https://drive.google.com/file/d/1uOHXYmUpz72qeFgQIvrqyjtRsRMdxPXf/view"},
+  {"id": "pdfwy2", "catId": "wayama", "cat": "အရှင်ဝါယာမသာရ စာအုပ်များ", "title": "အရှင်ဝါယာမသာရ စာအုပ် (၂)", "speaker": "ဆရာတော် ဦးဝါယမသာရ", "url": "https://drive.google.com/file/d/1wgWfrj5HA3_P6jDt9d3TpUmyD4Dc9Mjo/view"},
+  {"id": "pdfwy3", "catId": "wayama", "cat": "အရှင်ဝါယာမသာရ စာအုပ်များ", "title": "အရှင်ဝါယာမသာရ စာအုပ် (၃)", "speaker": "ဆရာတော် ဦးဝါယမသာရ", "url": "https://drive.google.com/file/d/1W9xJxJSkK2h1Y3plDUwuu1YsYhFenVXW/view"},
+  {"id": "pdfwy4", "catId": "wayama", "cat": "အရှင်ဝါယာမသာရ စာအုပ်များ", "title": "အရှင်ဝါယာမသာရ စာအုပ် (၄)", "speaker": "ဆရာတော် ဦးဝါယမသာရ", "url": "https://drive.google.com/file/d/1lPMW4eyU8Jt3ZvgNzJhjNAgdTs1LHpq0/view"},
+  {"id": "pdfwy5", "catId": "wayama", "cat": "အရှင်ဝါယာမသာရ စာအုပ်များ", "title": "အရှင်ဝါယာမသာရ စာအုပ် (၅)", "speaker": "ဆရာတော် ဦးဝါယမသာရ", "url": "https://drive.google.com/file/d/1rEYI23WvJn2bSQG9KT7Q8mSH7EHchNGS/view"},
+  {"id": "pdfwy6", "catId": "wayama", "cat": "အရှင်ဝါယာမသာရ စာအုပ်များ", "title": "အရှင်ဝါယာမသာရ စာအုပ် (၆)", "speaker": "ဆရာတော် ဦးဝါယမသာရ", "url": "https://drive.google.com/file/d/1mFC_c0jUdg70CE22gG6A25SNgEjx44oi/view"},
+  {"id": "pdfwy7", "catId": "wayama", "cat": "အရှင်ဝါယာမသာရ စာအုပ်များ", "title": "အရှင်ဝါယာမသာရ စာအုပ် (၇)", "speaker": "ဆရာတော် ဦးဝါယမသာရ", "url": "https://drive.google.com/file/d/1mz4r68-DwQbjFVXJ6NjANtZr6dfAcbEa/view"},
+  {"id": "pdfwy8", "catId": "wayama", "cat": "အရှင်ဝါယာမသာရ စာအုပ်များ", "title": "အရှင်ဝါယာမသာရ စာအုပ် (၈)", "speaker": "ဆရာတော် ဦးဝါယမသာရ", "url": "https://drive.google.com/file/d/1A28FactElMM8sKEWtZgibaY2JdaVQ57A/view"},
+  {"id": "pdfwy9", "catId": "wayama", "cat": "အရှင်ဝါယာမသာရ စာအုပ်များ", "title": "အရှင်ဝါယာမသာရ စာအုပ် (၉)", "speaker": "ဆရာတော် ဦးဝါယမသာရ", "url": "https://drive.google.com/file/d/1loiaMvt-pzwiLAkRq7zNr0UnfqycQOl6/view"},
+  {"id": "pdfwy10", "catId": "wayama", "cat": "အရှင်ဝါယာမသာရ စာအုပ်များ", "title": "ပဋ္ဌာန်းပစ္စယနိဒ္ဒေသ သင်တန်း (ကမ္ဘာအေး)", "speaker": "ဆရာတော် ဦးဝါယမသာရ", "url": "https://www.mediafire.com/file/up2z0vhuki5hhio/%E1%80%95%E1%80%8B%E1%80%B9%E1%80%8C%E1%80%AC%E1%80%94%E1%80%BA%E1%80%B8%E1%80%95%E1%80%85%E1%80%B9%E1%80%85%E1%80%9A%E1%80%94%E1%80%AD%E1%80%92%E1%80%B9%E1%80%92%E1%80%B1%E1%80%9E%E1%80%9E%E1%80%84%E1%80%BA%E1%80%90%E1%80%94%E1%80%BA%E1%80%B8%E1%80%80%E1%80%99%E1%80%B9%E1%80%98%E1%80%AC%E1%80%A1%E1%80%B1%E1%80%B8.pdf/file"},
+  {"id": "pdfwy11", "catId": "wayama", "cat": "အရှင်ဝါယာမသာရ စာအုပ်များ", "title": "အရှင်ဝါယာမသာရ စာအုပ် (၁၁)", "speaker": "ဆရာတော် ဦးဝါယမသာရ", "url": "https://drive.google.com/file/d/1tYPUmoFmFS4gJEszHSYySTzUdIafl9Qh/view"}
 ];
